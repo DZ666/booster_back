@@ -4,3 +4,5 @@ rabbit_data
 logs
 .idea
 postgres_data
+.env
+.stage.env
